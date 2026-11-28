@@ -13,4 +13,19 @@
 @media(max-width:680px){.wrap{width:calc(100% - 2rem)}.nav{gap:1rem;min-height:auto}.navlinks{gap:1rem;width:100%;justify-content:space-between}.navlinks a{font-size:.875rem}#theme-control{margin-left:auto}.hero{grid-template-columns:1fr;gap:2.5rem;padding-block:3rem}.hero .intro{font-size:1.0625rem}.hero h1{font-size:clamp(2.5rem,10vw,3.8rem)}.system{padding:1.5rem}.section{padding-block:3rem}.work-grid,.expertise,.about{grid-template-columns:1fr}.project-body{padding:1.4rem}.expertise{gap:2rem}.about{gap:1.5rem}.about dl{grid-template-columns:1fr;gap:.25rem}.about dd{margin-bottom:.8rem}.contact{padding-block:3rem}.contact-inner{display:block}.contact-links{margin-top:1.5rem}.project-art{padding:1.5rem 1rem}.art-line{width:10px}.footer{display:block}.footer a{display:inline-block;margin-top:.5rem}}
 @media(max-width:680px){.footer a{display:block}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
-@media print{.topbar,.actions,.contact,.footer,.print-controls{display:none!important}body{background:white;color:#21192c}.wrap{width:100%}.resume{padding:0}.resume h1{font-size:2rem}.resume h2{margin-top:1.1rem}.resume p,.resume li{color:#21192c}a{color:#3b1766}details{display:block}details>*{display:block!important}@page{size:A4;margin:16mm}}
+@media print {
+  .topbar,.actions,.contact,.footer,.print-controls { display:none!important; }
+  body { background:#fff; color:#21192c; }
+  .resume { width:100%; max-width:none; margin:0; padding:0; color:#21192c; font-size:11pt; line-height:1.3; }
+  .resume header { padding-bottom:6pt; margin-bottom:7pt; border-color:#ddd5e5; break-inside:avoid; }
+  .resume h1 { font-size:24pt; line-height:1.12; margin:0 0 5pt; }
+  .resume header p { margin:0 0 4pt; }
+  .resume h2 { font-size:12pt; line-height:1.2; margin:10pt 0 5pt; break-after:avoid; }
+  .resume h3 { font-size:11.5pt; line-height:1.2; margin:7pt 0 3pt; break-after:avoid; }
+  .resume p { margin:4pt 0 7pt; }
+  .resume ul { margin:3pt 0 7pt; padding-left:16pt; break-inside:avoid; }
+  .resume li { margin:2pt 0; }
+  .resume p,.resume li { color:#21192c; orphans:2; widows:2; }
+  .resume a { color:#3b1766; }
+  @page { size:A4; margin:14mm 16mm; }
+}
