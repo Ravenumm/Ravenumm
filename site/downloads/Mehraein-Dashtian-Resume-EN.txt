@@ -15,6 +15,7 @@ Docker Compose · Git · Turborepo · Node.js Test Runner · Playwright
 
 Selected production systems
 Hamresid Financial | Feb 2026 — Nov 2026
+https://www.kazemigold.ir/login
 Independently designed, developed & deployed
 - Independently designed, developed and deployed an operational financial production system for deposit, withdrawal and receipt approvals, with Tahesab integration and a persistent accounting job queue.
 - Handled concurrent approval requests with PostgreSQL transactions and locking, supported by concurrency regression scenarios.
@@ -22,6 +23,7 @@ Independently designed, developed & deployed
 - Improved user search, progressive transaction loading and receipt image processing with Web Workers.
 
 Mehraein Gold | Aug 2025 — Oct 2026
+https://mehraeingold.ir/
 Independently designed, developed & deployed
 - Independently designed, developed and deployed a commercial gold trading production system used in real business operations, with customer, administrator and seller applications.
 - Implemented wallets, buy/sell workflows, product management and APIs backed by PostgreSQL and Drizzle ORM.

@@ -7,7 +7,7 @@ module.exports = {
   // Replace this one value after a future custom domain is connected and verified.
   portfolioUrl: 'https://ravenumm.github.io/Ravenumm/',
   portfolioUrlVerifiedOn: '2026-11-28',
-  projectShowcases: { gold: null, hamresid: null },
+  projectShowcases: { gold: 'https://mehraeingold.ir/', hamresid: 'https://www.kazemigold.ir/login' },
   commercialSourcesPrivate: true,
   // Add full public profile URLs when available. Empty values are not displayed.
   github: 'https://github.com/Ravenumm',
