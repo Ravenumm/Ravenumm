@@ -1,0 +1,2 @@
+Source of truth: mehraein-portfolio/content/profile.cjs.
+This profile and website are generated from the same folder as the Persian and English resumes. Update that folder and rerun its build, documents, verify, render-pdf and prepare-github scripts before publishing.

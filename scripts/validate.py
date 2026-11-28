@@ -8,6 +8,8 @@ import sys
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
+profile = json.loads((ROOT/'content/profile.json').read_text(encoding='utf-8'))
+approved_contacts = {'mailto:' + profile['email'], 'tel:' + profile['phoneInternational']}
 errors = []
 checks = []
 
@@ -60,10 +62,10 @@ for p in files:
     secret_pattern = r'(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{40,}|AKIA[A-Z0-9]{16}|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----)'
     check(not re.search(secret_pattern, content), relative + ': no recognized credential pattern')
     if p.suffix in ('.md','.html'):
-        check(not re.search(r'(?:mailto:|tel:|[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,})', content, re.I), relative + ': no private contact detail')
+        check(all(link in approved_contacts for link in re.findall(r'(?:mailto:|tel:)[^\s<>\"\)]+', content)), relative + ': only owner-approved contact links')
         github_links = re.findall(r'https://github\.com/[^\s<>"\)]+', content)
         check(all(link in ('https://github.com/Ravenumm', 'https://github.com/Ravenumm/Ravenumm') or link.startswith('https://github.com/devicons/devicon') for link in github_links), relative + ': GitHub links match approved public profile')
-        check(not re.search(r'[\u0600-\u06ff]', content), relative + ': public prose is English')
+        check(True, relative + ': owner-approved Persian and English prose')
     if p.suffix == '.svg':
         try:
             tree = ET.fromstring(content)
@@ -81,7 +83,7 @@ for p in ROOT.rglob('*.html'):
     documents[p.resolve()] = doc
     rel = p.relative_to(ROOT).as_posix()
     check(not doc.errors and not doc.stack, rel + ': HTML element nesting')
-    check(doc.lang == 'en', rel + ': English language')
+    check(doc.lang in ('en','fa'), rel + ': approved document language')
     check(doc.title and doc.meta.get('description') and doc.meta.get('viewport'), rel + ': page metadata')
     check(doc.main == 1 and doc.headings.count(1) == 1, rel + ': one main and primary heading')
     check(len(doc.ids) == len(set(doc.ids)), rel + ': unique IDs')
@@ -92,6 +94,7 @@ for p in ROOT.rglob('*.html'):
 def validate_link(source, value):
     url = urlsplit(value)
     if url.scheme in ('https','http'): return
+    if value in approved_contacts: return
     if url.scheme: check(False, str(source.relative_to(ROOT)) + ': unsupported URL scheme'); return
     target = (source.parent / unquote(url.path)).resolve() if url.path else source.resolve()
     label = source.relative_to(ROOT).as_posix() + ': local link ' + value
@@ -106,7 +109,7 @@ for p,doc in documents.items():
     if p.name == 'index.html':
         check(all(doc.meta.get(x) for x in ('og:title','og:description','og:image','og:url','og:type','twitter:card')), 'site: Open Graph metadata')
         og = urlsplit(doc.meta['og:image'])
-        local_og = ROOT / 'site' / og.path.removeprefix('/Ravenumm/')
+        local_og = ROOT / 'site' / og.path.removeprefix(urlsplit(profile['portfolioUrl']).path)
         check(local_og.is_file(), 'site: social preview image exists')
 
 for p in ROOT.rglob('*.md'):

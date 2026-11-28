@@ -1,5 +1,9 @@
 # Profile evidence and measurement context
 
+## Confirmed production experience
+
+The owner explicitly confirmed that Mehraein Gold and Hamresid Financial are commercial systems independently designed, developed and deployed to production and used in real operational environments. This confirms deployment and operational use; it does not establish user counts, transaction volumes, revenue, uptime or any service guarantee. The owner also approved the existing phone number in publicly downloadable resumes.
+
 ## Scope
 
 Project names and high-level summaries are taken from the owner's supplied portfolio. Architecture diagrams describe reviewed local implementations and are explicitly conceptual; they are not screenshots of the applications. Private application source code, customer records, deployment addresses and security findings are outside this public repository.

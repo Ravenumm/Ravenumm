@@ -1,0 +1,46 @@
+Mehraein Dashtian
+Full-Stack Software Developer — Financial & gold trading systems
+mehraeindashtian@gmail.com | +98 917 545 9988 | Iran
+https://github.com/Ravenumm
+https://www.linkedin.com/in/mehraein-dashtian
+https://ravenumm.github.io/Ravenumm/
+
+Professional summary
+Full-stack software developer and computer engineering student with hands-on experience independently designing, developing, and deploying production financial and gold trading systems. Experienced in web application architecture, database design, transaction management, concurrency control, accounting integrations, and performance optimization using React, Next.js, TypeScript, and PostgreSQL. Combines end-to-end software development capabilities with practical knowledge of gold industry operations and business workflows.
+
+Technical skills
+React · Next.js · TypeScript · SCSS · Redux Toolkit
+Node.js · PostgreSQL · Drizzle ORM · REST API · JWT / Zod
+Docker Compose · Git · Turborepo · Node.js Test Runner · Playwright
+
+Selected production systems
+Hamresid Financial | Feb 2026 — Nov 2026
+Independently designed, developed & deployed
+- Independently designed, developed and deployed an operational financial production system for deposit, withdrawal and receipt approvals, with Tahesab integration and a persistent accounting job queue.
+- Handled concurrent approval requests with PostgreSQL transactions and locking, supported by concurrency regression scenarios.
+- Separated external inquiries from initial dashboard loading; recorded server response time fell from 6.47–8.54 s to 141 ms in documented requests.
+- Improved user search, progressive transaction loading and receipt image processing with Web Workers.
+
+Mehraein Gold | Aug 2025 — Oct 2026
+Independently designed, developed & deployed
+- Independently designed, developed and deployed a commercial gold trading production system used in real business operations, with customer, administrator and seller applications.
+- Implemented wallets, buy/sell workflows, product management and APIs backed by PostgreSQL and Drizzle ORM.
+- Built a price monitoring service, shared authentication modules and multi-service deployment with Docker Compose.
+
+Periods reflect the available Git history.
+
+Education
+B.Sc. in Computer Engineering — in progress
+Zand Institute of Higher Education, Shiraz
+Started in 1403 SH (2024/25)
+
+Domain experience
+Goldsmith workshop and gold retail experience; practical knowledge of gold products, sales and business operations.
+6 years in goldsmithing · 6 months in gold retail
+
+Training & certificates
+C# certificate; goldsmithing and gold sales certificates
+
+
+Languages
+Persian · Upper-intermediate English (self-assessed)

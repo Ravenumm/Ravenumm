@@ -1,0 +1,454 @@
+{
+  "email": "mehraeindashtian@gmail.com",
+  "phone": "09175459988",
+  "phoneInternational": "+989175459988",
+  "phoneDisplayInternational": "+98 917 545 9988",
+  "portfolioUrl": "https://ravenumm.github.io/Ravenumm/",
+  "portfolioUrlVerifiedOn": "2026-11-28",
+  "projectShowcases": {
+    "gold": null,
+    "hamresid": null
+  },
+  "commercialSourcesPrivate": true,
+  "github": "https://github.com/Ravenumm",
+  "linkedin": "https://www.linkedin.com/in/mehraein-dashtian",
+  "university": {
+    "fa": "مؤسسه آموزش عالی زند، شیراز",
+    "en": "Zand Institute of Higher Education, Shiraz"
+  },
+  "educationStart": {
+    "fa": "شروع تحصیل: ۱۴۰۳",
+    "en": "Started in 1403 SH (2024/25)"
+  },
+  "certificateIssuer": "",
+  "experienceDates": {
+    "fa": "۶ سال طلاسازی · ۶ ماه طلافروشی",
+    "en": "6 years in goldsmithing · 6 months in gold retail"
+  },
+  "fa": {
+    "name": "مهرآئین دشتیان",
+    "title": "توسعه‌دهنده نرم‌افزار فول‌استک",
+    "specialty": "با تمرکز بر سامانه‌های مالی و طلا",
+    "description": "مهرآئین دشتیان، توسعه‌دهنده نرم‌افزار فول‌استک با تجربه طراحی، توسعه و استقرار مستقل سامانه‌های مالی و معاملات طلا در محیط عملیاتی (Production).",
+    "nav": [
+      "پروژه‌ها",
+      "تخصص",
+      "درباره من",
+      "تماس"
+    ],
+    "resume": "رزومه فارسی",
+    "language": "English",
+    "eyebrow": "مهرآئین دشتیان / توسعه‌دهنده فول‌استک",
+    "hero": [
+      "از شناخت بازار،",
+      "تا ساخت محصول."
+    ],
+    "intro": "سامانه‌های مالی و معاملات طلا را مستقل طراحی، توسعه و در محیط عملیاتی (Production) مستقر کرده‌ام؛ محصولاتی که در عملیات واقعی کسب‌وکار استفاده می‌شوند، از رابط کاربری تا داده و استقرار.",
+    "workCTA": "دیدن پروژه‌ها",
+    "contactCTA": "گفت‌وگو درباره همکاری",
+    "availability": "پذیرای فرصت‌های استخدام و همکاری پروژه‌ای در ایران",
+    "diagramCaption": "توسعه‌ی یکپارچه، از تجربه‌ی کاربر تا زیرساخت",
+    "diagram": [
+      "رابط کاربر",
+      "منطق کسب‌وکار",
+      "داده و تراکنش",
+      "استقرار و نگهداری"
+    ],
+    "ribbon": [
+      "توسعه مستقل محصول",
+      "شناخت بازار طلا",
+      "تجربه سامانه‌های مالی"
+    ],
+    "workLabel": "پروژه‌های منتخب",
+    "workTitle": "دو محصول، با مسئله‌های واقعی.",
+    "workIntro": "هر دو سامانه‌ی تجاری را مستقل طراحی، توسعه و مستقر کرده‌ام و هر دو در محیط عملیاتی واقعی مورد استفاده‌اند.",
+    "roleLabel": "نقش من",
+    "role": "طراحی، توسعه و استقرار مستقل",
+    "periodLabel": "فعالیت ثبت‌شده در Git",
+    "detailsLabel": "بررسی مسئله و راهکار",
+    "problemLabel": "مسئله",
+    "solutionLabel": "راهکار",
+    "outcomeLabel": "نتیجه و قابلیت‌ها",
+    "architectureLabel": "معماری در یک نگاه",
+    "gold": {
+      "name": "سامانه طلای مهرآئین",
+      "fullName": "سامانه خرید و فروش برخط طلا و مصنوعات طلای مهرآئین",
+      "tag": "معاملات طلا / تجارت الکترونیک",
+      "period": "مرداد ۱۴۰۴ — آبان ۱۴۰۵",
+      "summary": "سامانه‌ی تجاری خرید و فروش برخط طلا، با طراحی، توسعه و استقرار مستقل در محیط عملیاتی (Production). مورد استفاده در عملیات واقعی، با پنل‌های مجزای مشتری، مدیر و فروشنده، کیف پول و مدیریت محصولات.",
+      "problem": "عملیات خرید و فروش طلا به هماهنگی قیمت، سفارش، موجودی کیف پول و دسترسی نقش‌های مختلف نیاز دارد. طراحی محصول باید با شیوه‌ی کار بازار و حساسیت داده‌های مالی سازگار باشد.",
+      "solution": "پیاده‌سازی یک مونو‌ریپو با سه وب‌اپلیکیشن برای مشتری، مدیر و فروشنده، ماژول‌های مشترک احراز هویت و دیتابیس، و سرویس مستقل پایش قیمت. منطق معاملات در سمت سرور و تجربه‌ی کاربری متناسب با زبان فارسی توسعه یافته است.",
+      "outcomes": [
+        "پنل‌های مجزا برای مشتری، مدیر و فروشنده",
+        "کیف پول، گردش معاملات و مدیریت محصولات",
+        "پایش قیمت و به‌روزرسانی اطلاعات بازار",
+        "استقرار چند سرویس با Docker Compose"
+      ],
+      "layers": [
+        "مشتری · مدیر · فروشنده",
+        "API و سرویس پایش قیمت",
+        "PostgreSQL و ماژول‌های مشترک"
+      ],
+      "tech": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Docker"
+      ],
+      "visualTitle": "یک محصول. سه تجربه‌ی کاربری.",
+      "visualLabels": [
+        "مشتری",
+        "مدیر",
+        "فروشنده"
+      ],
+      "visualCenter": "هسته‌ی معاملات",
+      "visualBottom": "کیف پول · محصولات · قیمت"
+    },
+    "hamresid": {
+      "name": "سامانه مالی هم‌رسید",
+      "fullName": "سامانه مالی هم‌رسید",
+      "tag": "عملیات مالی / یکپارچه‌سازی حسابداری",
+      "period": "اسفند ۱۴۰۴ — آذر ۱۴۰۵",
+      "summary": "سامانه‌ی مالی تجاری با طراحی، توسعه و استقرار مستقل در محیط عملیاتی (Production). مورد استفاده برای گردش واقعی واریز و برداشت، تأیید رسید و ثبت حسابداری، با تمرکز بر سازگاری داده و پیگیری عملیات.",
+      "problem": "تأیید رسید و تغییر موجودی باید در برابر درخواست‌های هم‌زمان درست عمل کند. قطع ارتباط با سرویس حسابداری نیز نباید وضعیت ثبت عملیات را مبهم و پیگیری آن را دشوار کند.",
+      "solution": "توسعه‌ی گردش تأیید مبتنی بر تراکنش و قفل‌گذاری PostgreSQL، صف پایدار ثبت حسابداری با استعلام وضعیت پیش از ارسال مجدد، و آزمون سناریوهای هم‌زمان. دریافت موجودی از سرویس بیرونی نیز از پاسخ اولیه‌ی داشبورد جدا شده است.",
+      "outcomes": [
+        "اتصال به ته‌حساب و پیگیری وضعیت ثبت اسناد",
+        "کنترل هم‌زمانی تأیید رسید و تغییر موجودی",
+        "پردازش تصاویر رسید و پشتیبانی از HEIC و PDF",
+        "جست‌وجوی کاربران و بارگذاری مرحله‌ای تراکنش‌ها"
+      ],
+      "layers": [
+        "پنل مشتری و مدیریت",
+        "گردش رسید و صف ثبت حسابداری",
+        "PostgreSQL و اتصال به ته‌حساب"
+      ],
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Web Workers",
+        "Docker"
+      ],
+      "visualTitle": "از دریافت رسید تا ثبت حسابداری.",
+      "visualLabels": [
+        "دریافت رسید",
+        "بررسی و تأیید",
+        "ثبت حسابداری"
+      ],
+      "visualCenter": "گردش مالی قابل پیگیری",
+      "visualBottom": "اعتبارسنجی · تراکنش · استعلام"
+    },
+    "evidenceLabel": "یک بهبود مستند",
+    "evidenceTitle": "داشبوردی که زودتر آماده‌ی کار می‌شود.",
+    "before": "پیش از تغییر",
+    "after": "پس از تغییر",
+    "beforeValue": "۶٫۴۷–۸٫۵۴ ثانیه",
+    "afterValue": "۱۴۱ میلی‌ثانیه",
+    "evidenceText": "با جدا کردن استعلام موجودی سرویس بیرونی از بارگذاری اولیه، زمان پاسخ سمت سرور در درخواست ثبت‌شده کاهش یافت.",
+    "evidenceNote": "مقایسه‌ی دو درخواست پیش از تغییر با یک درخواست پس از تغییر در گزارش عملیاتی پروژه؛ این عدد زمان کامل بارگذاری مرورگر یا تضمین عملکرد در همه شرایط نیست.",
+    "skillsLabel": "تخصص",
+    "skillsTitle": "از رابط تا زیرساخت.",
+    "skillsIntro": "ابزارها را در کنار مسئله‌ای می‌بینم که حل می‌کنند: رابط قابل استفاده، منطق مالی قابل اتکا و محصولی که بتوان آن را نگهداری کرد.",
+    "skills": [
+      {
+        "title": "رابط کاربری و تجربه وب",
+        "text": "ساخت رابط‌های فارسی و راست‌به‌چپ، پنل‌های مدیریتی و جریان‌های تعاملی.",
+        "items": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "SCSS",
+          "Redux Toolkit"
+        ]
+      },
+      {
+        "title": "بک‌اند و داده",
+        "text": "طراحی API، احراز هویت، گردش‌های مالی و یکپارچه‌سازی سرویس‌ها.",
+        "items": [
+          "Node.js",
+          "PostgreSQL",
+          "Drizzle ORM",
+          "REST API",
+          "JWT / Zod"
+        ]
+      },
+      {
+        "title": "کیفیت و تحویل محصول",
+        "text": "بررسی خطا، آزمون سناریوهای حساس، تحلیل عملکرد و استقرار سرویس‌ها.",
+        "items": [
+          "Docker Compose",
+          "Git",
+          "Turborepo",
+          "Node.js Test Runner",
+          "Playwright"
+        ]
+      }
+    ],
+    "aboutLabel": "درباره من",
+    "aboutTitle": "هم زبان بازار، هم زبان کد.",
+    "aboutText": "تجربه‌ی کار در کارگاه طلاسازی و طلافروشی، شناخت عملی از محصولات، معامله و نیازهای روزمره‌ی این کسب‌وکار به من داده است. این شناخت را در توسعه‌ی نرم‌افزار به کار می‌گیرم تا راهکار با مسئله‌ی واقعی کسب‌وکار هماهنگ باشد.",
+    "aboutText2": "دانشجوی کارشناسی مهندسی کامپیوتر هستم و دو سامانه‌ی تجاری در حوزه‌ی طلا و عملیات مالی را مستقل طراحی، توسعه و در محیط عملیاتی مستقر کرده‌ام. هر دو در عملیات واقعی کسب‌وکار استفاده می‌شوند. به همکاری با تیم‌ها و کسب‌وکارهایی علاقه دارم که برای کیفیت محصول و حل دقیق مسئله ارزش قائل‌اند.",
+    "educationLabel": "تحصیلات",
+    "education": "کارشناسی مهندسی کامپیوتر — در حال تحصیل",
+    "backgroundLabel": "تجربه‌ی حوزه کسب‌وکار",
+    "background": "فعالیت در کارگاه طلاسازی و طلافروشی",
+    "certificatesLabel": "آموزش و مدارک",
+    "certificates": "مدرک C# و مدارک مرتبط با طلاسازی و فروشندگی طلا",
+    "languagesLabel": "زبان‌ها",
+    "languages": "فارسی · انگلیسی متوسط رو به بالا (خودارزیابی)",
+    "contactLabel": "شروع همکاری",
+    "contactTitle": "برای ساخت محصول بعدی، صحبت کنیم.",
+    "contactText": "برای فرصت شغلی، توسعه‌ی یک سامانه یا همکاری روی محصول، از طریق ایمیل یا تلفن با من در ارتباط باشید.",
+    "emailLabel": "ایمیل",
+    "phoneLabel": "تلفن",
+    "copy": "کپی ایمیل",
+    "copied": "ایمیل کپی شد",
+    "copyFailed": "لطفاً آدرس ایمیل را انتخاب و کپی کنید.",
+    "footer": "مهرآئین دشتیان · طراحی و توسعه وب",
+    "top": "بازگشت به ابتدا",
+    "datesNote": "بازه‌های پروژه از اولین تا آخرین تاریخ ثبت‌شده در تاریخچه‌ی موجود Git استخراج شده‌اند و لزوماً زمان کامل اجرای پروژه نیستند.",
+    "resumeLabels": {
+      "summary": "خلاصه حرفه‌ای",
+      "skills": "مهارت‌های فنی",
+      "projects": "سامانه‌های عملیاتی منتخب",
+      "education": "تحصیلات",
+      "domain": "تجربه مرتبط با حوزه",
+      "certificates": "آموزش و مدارک",
+      "languages": "زبان‌ها",
+      "print": "چاپ / ذخیره PDF",
+      "back": "پورتفولیو",
+      "download": "دانلود PDF",
+      "dateNote": "بازه‌ها بر اساس تاریخچه موجود Git هستند.",
+      "domainText": "کار در کارگاه طلاسازی و طلافروشی؛ شناخت عملی از محصولات طلا، فروش و نیازهای کسب‌وکار.",
+      "summaryText": "توسعه‌دهنده نرم‌افزار فول‌استک و دانشجوی مهندسی کامپیوتر با تجربه طراحی، توسعه و استقرار مستقل سامانه‌های مالی و معاملات طلا در محیط عملیاتی (Production). دارای تجربه عملی در معماری برنامه‌های تحت وب، طراحی پایگاه داده، مدیریت تراکنش‌ها، کنترل هم‌زمانی، یکپارچه‌سازی سرویس‌های حسابداری و بهینه‌سازی عملکرد نرم‌افزار با استفاده از React، Next.js، TypeScript و PostgreSQL. برخوردار از شناخت عملی فرایندهای کسب‌وکار و نیازهای صنعت طلا."
+    },
+    "resumeGold": [
+      "طراحی، توسعه و استقرار مستقل سامانه تجاری طلا در محیط عملیاتی (Production)، با پنل‌های مشتری، مدیر و فروشنده و استفاده در عملیات واقعی.",
+      "پیاده‌سازی کیف پول، خرید و فروش، مدیریت محصولات و APIهای مبتنی بر PostgreSQL و Drizzle ORM.",
+      "توسعه سرویس پایش قیمت، ماژول‌های مشترک احراز هویت و استقرار چند سرویس با Docker Compose."
+    ],
+    "resumeHamresid": [
+      "طراحی، توسعه و استقرار مستقل سامانه مالی در محیط عملیاتی (Production)، برای واریز، برداشت، تأیید رسید و اتصال به ته‌حساب با صف پایدار ثبت حسابداری.",
+      "کنترل درخواست‌های هم‌زمان با تراکنش و قفل‌گذاری PostgreSQL و آزمون سناریوهای تأیید رسید.",
+      "جداسازی استعلام بیرونی از پاسخ اولیه داشبورد؛ کاهش زمان پاسخ سرور از ۶٫۴۷–۸٫۵۴ ثانیه به ۱۴۱ میلی‌ثانیه در درخواست‌های مستند.",
+      "بهبود جست‌وجوی کاربران، بارگذاری مرحله‌ای تراکنش‌ها و پردازش تصویر رسید با Web Workers."
+    ]
+  },
+  "en": {
+    "name": "Mehraein Dashtian",
+    "title": "Full-Stack Software Developer",
+    "specialty": "Financial & gold trading systems",
+    "description": "Mehraein Dashtian — full-stack software developer with experience independently designing, developing and deploying production financial and gold trading systems.",
+    "nav": [
+      "Projects",
+      "Expertise",
+      "About",
+      "Contact"
+    ],
+    "resume": "English résumé",
+    "language": "فارسی",
+    "eyebrow": "Mehraein Dashtian / Full-stack developer",
+    "hero": [
+      "Market insight.",
+      "Built into software."
+    ],
+    "intro": "I independently design, develop and deploy production financial and gold trading systems used in real business operations, connecting interfaces, business workflows and relational data.",
+    "workCTA": "Explore my work",
+    "contactCTA": "Discuss a collaboration",
+    "availability": "Open to employment and project work in Iran",
+    "diagramCaption": "End-to-end development, from user experience to infrastructure",
+    "diagram": [
+      "User experience",
+      "Business logic",
+      "Data & transactions",
+      "Deployment & maintenance"
+    ],
+    "ribbon": [
+      "Independent product development",
+      "Gold market experience",
+      "Financial systems"
+    ],
+    "workLabel": "Selected work",
+    "workTitle": "Two products. Real business problems.",
+    "workIntro": "I independently designed, developed and deployed both commercial systems. Both are used in real operational environments.",
+    "roleLabel": "My role",
+    "role": "Independently designed, developed & deployed",
+    "periodLabel": "Recorded Git activity",
+    "detailsLabel": "Explore the case study",
+    "problemLabel": "The problem",
+    "solutionLabel": "The approach",
+    "outcomeLabel": "What the product delivers",
+    "architectureLabel": "Architecture at a glance",
+    "gold": {
+      "name": "Mehraein Gold",
+      "fullName": "Mehraein online gold & gold jewelry trading platform",
+      "tag": "Gold trading / Commerce",
+      "period": "Aug 2025 — Oct 2026",
+      "summary": "A commercial gold and jewelry trading platform, independently designed, developed and deployed to production. Used in real business operations, with customer, administrator and seller applications, wallets and product management.",
+      "problem": "Gold trading requires coordination between prices, orders, wallet balances and different user roles. The product needs to reflect how the market works while treating financial data with care.",
+      "solution": "Built a monorepo with three web applications, shared authentication and database modules, and a separate price monitoring service. Trading logic runs on the server, with interfaces designed for Persian-speaking users.",
+      "outcomes": [
+        "Dedicated customer, administrator and seller applications",
+        "Wallets, trading history and product management",
+        "Price monitoring and market data updates",
+        "Multi-service deployment with Docker Compose"
+      ],
+      "layers": [
+        "Customer · Administrator · Seller",
+        "APIs & price monitoring service",
+        "PostgreSQL & shared modules"
+      ],
+      "tech": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Docker"
+      ],
+      "visualTitle": "One product. Three user experiences.",
+      "visualLabels": [
+        "Customer",
+        "Administrator",
+        "Seller"
+      ],
+      "visualCenter": "Trading core",
+      "visualBottom": "Wallets · Products · Prices"
+    },
+    "hamresid": {
+      "name": "Hamresid Financial",
+      "fullName": "Hamresid financial operations platform",
+      "tag": "Financial operations / Accounting integration",
+      "period": "Feb 2026 — Nov 2026",
+      "summary": "An operational financial system, independently designed, developed and deployed to production. Used for real deposit, withdrawal, receipt approval and accounting workflows, with a focus on data consistency and traceability.",
+      "problem": "Receipt approval and balance changes must remain consistent under concurrent requests. Accounting service interruptions also need traceable outcomes and a clear review process.",
+      "solution": "Implemented PostgreSQL transactions and locking for approvals, a persistent accounting job queue with inquiries before resubmission, and concurrency regression scenarios. External balance inquiries were separated from the initial dashboard response.",
+      "outcomes": [
+        "Tahesab integration with accounting status tracking",
+        "Concurrency control for approvals and balance changes",
+        "Receipt image processing with HEIC and PDF support",
+        "User search and progressive transaction loading"
+      ],
+      "layers": [
+        "Customer & administrator interfaces",
+        "Receipt workflow & accounting job queue",
+        "PostgreSQL & Tahesab integration"
+      ],
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Web Workers",
+        "Docker"
+      ],
+      "visualTitle": "From receipt to accounting record.",
+      "visualLabels": [
+        "Receive",
+        "Review & approve",
+        "Record"
+      ],
+      "visualCenter": "Traceable financial workflow",
+      "visualBottom": "Validation · Transactions · Inquiries"
+    },
+    "evidenceLabel": "A documented improvement",
+    "evidenceTitle": "A dashboard ready for work, sooner.",
+    "before": "Before",
+    "after": "After",
+    "beforeValue": "6.47–8.54 s",
+    "afterValue": "141 ms",
+    "evidenceText": "Separating an external balance inquiry from the initial dashboard load reduced server response time in the recorded request.",
+    "evidenceNote": "Two pre-change requests compared with one post-change request in the project operations report. These figures describe server response time, not full browser load time or a guarantee across workloads.",
+    "skillsLabel": "Expertise",
+    "skillsTitle": "From interface to infrastructure.",
+    "skillsIntro": "I connect the tools to the problem: a usable interface, dependable financial logic and a product that can be maintained.",
+    "skills": [
+      {
+        "title": "Interfaces & web experience",
+        "text": "Persian and right-to-left interfaces, admin dashboards and interactive workflows.",
+        "items": [
+          "React",
+          "Next.js",
+          "TypeScript",
+          "SCSS",
+          "Redux Toolkit"
+        ]
+      },
+      {
+        "title": "Backend & data",
+        "text": "APIs, authentication, financial workflows and service integrations.",
+        "items": [
+          "Node.js",
+          "PostgreSQL",
+          "Drizzle ORM",
+          "REST API",
+          "JWT / Zod"
+        ]
+      },
+      {
+        "title": "Quality & delivery",
+        "text": "Debugging, critical workflow tests, performance investigation and service deployment.",
+        "items": [
+          "Docker Compose",
+          "Git",
+          "Turborepo",
+          "Node.js Test Runner",
+          "Playwright"
+        ]
+      }
+    ],
+    "aboutLabel": "About me",
+    "aboutTitle": "I speak both market and code.",
+    "aboutText": "Working in a goldsmith workshop and gold retail gave me a practical understanding of products, trading and day-to-day business needs. I bring that domain experience into software development to keep the solution connected to the actual problem.",
+    "aboutText2": "I am a computer engineering bachelor’s student and independently designed, developed and deployed two commercial production systems for gold trading and financial operations. Both are used in real business operations. I am interested in teams and businesses that value product quality and thoughtful problem solving.",
+    "educationLabel": "Education",
+    "education": "B.Sc. in Computer Engineering — in progress",
+    "backgroundLabel": "Domain experience",
+    "background": "Goldsmith workshop & gold retail",
+    "certificatesLabel": "Training & certificates",
+    "certificates": "C# certificate; goldsmithing and gold sales certificates",
+    "languagesLabel": "Languages",
+    "languages": "Persian · Upper-intermediate English (self-assessed)",
+    "contactLabel": "Let’s collaborate",
+    "contactTitle": "Let’s build the next product.",
+    "contactText": "For a role, a new system or a product collaboration, reach me by email or phone.",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "copy": "Copy email",
+    "copied": "Email copied",
+    "copyFailed": "Please select and copy the email address.",
+    "footer": "Mehraein Dashtian · Web design & development",
+    "top": "Back to top",
+    "datesNote": "Project periods reflect the first and last dates in the available Git history and may not cover the full development period.",
+    "resumeLabels": {
+      "summary": "Professional summary",
+      "skills": "Technical skills",
+      "projects": "Selected production systems",
+      "education": "Education",
+      "domain": "Domain experience",
+      "certificates": "Training & certificates",
+      "languages": "Languages",
+      "print": "Print / save PDF",
+      "back": "Portfolio",
+      "download": "Download PDF",
+      "dateNote": "Periods reflect the available Git history.",
+      "domainText": "Goldsmith workshop and gold retail experience; practical knowledge of gold products, sales and business operations.",
+      "summaryText": "Full-stack software developer and computer engineering student with hands-on experience independently designing, developing, and deploying production financial and gold trading systems. Experienced in web application architecture, database design, transaction management, concurrency control, accounting integrations, and performance optimization using React, Next.js, TypeScript, and PostgreSQL. Combines end-to-end software development capabilities with practical knowledge of gold industry operations and business workflows."
+    },
+    "resumeGold": [
+      "Independently designed, developed and deployed a commercial gold trading production system used in real business operations, with customer, administrator and seller applications.",
+      "Implemented wallets, buy/sell workflows, product management and APIs backed by PostgreSQL and Drizzle ORM.",
+      "Built a price monitoring service, shared authentication modules and multi-service deployment with Docker Compose."
+    ],
+    "resumeHamresid": [
+      "Independently designed, developed and deployed an operational financial production system for deposit, withdrawal and receipt approvals, with Tahesab integration and a persistent accounting job queue.",
+      "Handled concurrent approval requests with PostgreSQL transactions and locking, supported by concurrency regression scenarios.",
+      "Separated external inquiries from initial dashboard loading; recorded server response time fell from 6.47–8.54 s to 141 ms in documented requests.",
+      "Improved user search, progressive transaction loading and receipt image processing with Web Workers."
+    ]
+  }
+}
