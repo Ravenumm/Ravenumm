@@ -56,20 +56,13 @@ A commercial gold and jewelry trading platform, independently designed, develope
 
 ### Hamresid Financial
 
-An operational financial system, independently designed, developed and deployed to production. Used for real deposit, withdrawal, receipt approval and accounting workflows, with a focus on data consistency and traceability.
+A commercial financial web application, independently designed, developed and deployed to production for real business operations. Public material is limited to my role and technical experience.
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/projects/hamresid-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/projects/hamresid-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/projects/hamresid-dark.svg">
-  <img src="assets/projects/hamresid-light.svg" alt="Conceptual Hamresid Financial workflow: receipt submission, validation and database locking, PostgreSQL commit, persistent accounting jobs and external accounting delivery." width="1080">
-</picture>
+**My contribution:** responsive Persian interfaces, TypeScript server development, relational data modeling, regression testing and production deployment.
 
-**Challenge:** concurrent receipt approvals and interruptions to external accounting delivery can leave financial state difficult to track.
+Product screens, business rules, implementation walkthroughs and application access remain private.
 
-**Approach:** PostgreSQL transactions and locking support approval consistency; persistent jobs let accounting delivery be tracked separately from the interactive workflow. Receipt processing and progressive transaction loading support the administrative experience.
-
-[Read the Hamresid Financial case study](https://ravenumm.github.io/Ravenumm/#case-hamresid-financial)
+[Read the Hamresid project overview](https://github.com/Ravenumm/hamresid-overview)
 
 ## Engineering evidence
 
@@ -80,7 +73,7 @@ An operational financial system, independently designed, developed and deployed 
   <img src="assets/diagrams/handler-latency-light.svg" alt="Recorded server-handler observations: two earlier requests of 6.47 seconds and 8.54 seconds, and one later request of 141 milliseconds. Not a controlled benchmark." width="1080">
 </picture>
 
-The documented change moved an external accounting balance inquiry out of the initial dashboard response path. Recorded handler times were **6.47 s** and **8.54 s** for two earlier requests, and **141 ms** for one later request.
+The documented work improved dashboard response handling. Recorded handler times were **6.47 s** and **8.54 s** for two earlier requests, and **141 ms** for one later request.
 
 These limited observations are not end-to-end browser timings or a controlled load benchmark; they establish no general speedup, throughput or service guarantee. [Measurement context](docs/PROFILE_EVIDENCE.md)
 

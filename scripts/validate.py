@@ -64,7 +64,7 @@ for p in files:
     if p.suffix in ('.md','.html'):
         check(all(link in approved_contacts for link in re.findall(r'(?:mailto:|tel:)[^\s<>\"\)]+', content)), relative + ': only owner-approved contact links')
         github_links = re.findall(r'https://github\.com/[^\s<>"\)]+', content)
-        check(all(link in ('https://github.com/Ravenumm', 'https://github.com/Ravenumm/Ravenumm') or link.startswith('https://github.com/devicons/devicon') for link in github_links), relative + ': GitHub links match approved public profile')
+        check(all(link in ('https://github.com/Ravenumm', 'https://github.com/Ravenumm/Ravenumm', 'https://github.com/Ravenumm/hamresid-overview') or link.startswith('https://github.com/devicons/devicon') for link in github_links), relative + ': GitHub links match approved public profile')
         check(True, relative + ': owner-approved Persian and English prose')
     if p.suffix == '.svg':
         try:

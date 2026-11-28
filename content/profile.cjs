@@ -1,3 +1,5 @@
+// Public Hamresid material is limited to role, general technical experience and supported outcomes.
+// Keep product screens, distinctive workflows, business rules and deployment access private.
 module.exports = {
   email: 'mehraeindashtian@gmail.com',
   phone: '09175459988',
@@ -7,7 +9,7 @@ module.exports = {
   // Replace this one value after a future custom domain is connected and verified.
   portfolioUrl: 'https://ravenumm.github.io/Ravenumm/',
   portfolioUrlVerifiedOn: '2026-11-28',
-  projectShowcases: { gold: 'https://mehraeingold.ir/', hamresid: 'https://www.kazemigold.ir/login' },
+  projectShowcases: { gold: 'https://mehraeingold.ir/', hamresid: 'https://github.com/Ravenumm/hamresid-overview' },
   commercialSourcesPrivate: true,
   // Add full public profile URLs when available. Empty values are not displayed.
   github: 'https://github.com/Ravenumm',
@@ -48,19 +50,43 @@ module.exports = {
       visualTitle: 'یک محصول. سه تجربه‌ی کاربری.', visualLabels: ['مشتری', 'مدیر', 'فروشنده'], visualCenter: 'هسته‌ی معاملات', visualBottom: 'کیف پول · محصولات · قیمت',
     },
     hamresid: {
-      name: 'سامانه مالی هم‌رسید', fullName: 'سامانه مالی هم‌رسید',
-      tag: 'عملیات مالی / یکپارچه‌سازی حسابداری', period: 'اسفند ۱۴۰۴ — آذر ۱۴۰۵',
-      summary: 'سامانه‌ی مالی تجاری با طراحی، توسعه و استقرار مستقل در محیط عملیاتی (Production). مورد استفاده برای گردش واقعی واریز و برداشت، تأیید رسید و ثبت حسابداری، با تمرکز بر سازگاری داده و پیگیری عملیات.',
-      problem: 'تأیید رسید و تغییر موجودی باید در برابر درخواست‌های هم‌زمان درست عمل کند. قطع ارتباط با سرویس حسابداری نیز نباید وضعیت ثبت عملیات را مبهم و پیگیری آن را دشوار کند.',
-      solution: 'توسعه‌ی گردش تأیید مبتنی بر تراکنش و قفل‌گذاری PostgreSQL، صف پایدار ثبت حسابداری با استعلام وضعیت پیش از ارسال مجدد، و آزمون سناریوهای هم‌زمان. دریافت موجودی از سرویس بیرونی نیز از پاسخ اولیه‌ی داشبورد جدا شده است.',
-      outcomes: ['اتصال به ته‌حساب و پیگیری وضعیت ثبت اسناد', 'کنترل هم‌زمانی تأیید رسید و تغییر موجودی', 'پردازش تصاویر رسید و پشتیبانی از HEIC و PDF', 'جست‌وجوی کاربران و بارگذاری مرحله‌ای تراکنش‌ها'],
-      layers: ['پنل مشتری و مدیریت', 'گردش رسید و صف ثبت حسابداری', 'PostgreSQL و اتصال به ته‌حساب'],
-      tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle ORM', 'Web Workers', 'Docker'],
-      visualTitle: 'از دریافت رسید تا ثبت حسابداری.', visualLabels: ['دریافت رسید', 'بررسی و تأیید', 'ثبت حسابداری'], visualCenter: 'گردش مالی قابل پیگیری', visualBottom: 'اعتبارسنجی · تراکنش · استعلام',
+      "name": "سامانه مالی هم‌رسید",
+      "fullName": "سامانه مالی هم‌رسید",
+      "tag": "برنامهٔ تحت وب تجاری",
+      "period": "اسفند ۱۴۰۴ — آذر ۱۴۰۵",
+      "summary": "برنامهٔ تحت وب مالی با طراحی، توسعه و استقرار مستقل در محیط عملیاتی و استفاده در کسب‌وکار واقعی. معرفی عمومی به نقش من و تجربهٔ فنی محدود است.",
+      "problem": "تحویل یک برنامهٔ قابل نگهداری برای کسب‌وکار، با رابط قابل استفاده و رفتار قابل اتکای سرور.",
+      "solution": "مسئولیت چرخهٔ توسعه از طراحی رابط و APIهای TypeScript تا مدل‌سازی رابطه‌ای، آزمون و استقرار را بر عهده داشتم. گردش‌های اختصاصی محصول و جزئیات پیاده‌سازی خصوصی می‌مانند.",
+      "outcomes": [
+        "رابط فارسی و راست‌به‌چپ با چیدمان واکنش‌گرا",
+        "اعتبارسنجی و کنترل دسترسی در سرور",
+        "مدل‌سازی رابطه‌ای و آزمون رگرسیون",
+        "استقرار مستقل و نگهداری در محیط عملیاتی"
+      ],
+      "layers": [
+        "توسعهٔ رابط",
+        "توسعهٔ سرور",
+        "داده و تحویل محصول"
+      ],
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Docker"
+      ],
+      "visualTitle": "توسعهٔ مستقل فول‌استک.",
+      "visualLabels": [
+        "رابط",
+        "سرور",
+        "داده"
+      ],
+      "visualCenter": "برنامهٔ تحت وب عملیاتی",
+      "visualBottom": "توسعه · آزمون · استقرار"
     },
     evidenceLabel: 'یک بهبود مستند', evidenceTitle: 'داشبوردی که زودتر آماده‌ی کار می‌شود.',
     before: 'پیش از تغییر', after: 'پس از تغییر', beforeValue: '۶٫۴۷–۸٫۵۴ ثانیه', afterValue: '۱۴۱ میلی‌ثانیه',
-    evidenceText: 'با جدا کردن استعلام موجودی سرویس بیرونی از بارگذاری اولیه، زمان پاسخ سمت سرور در درخواست ثبت‌شده کاهش یافت.',
+    evidenceText: "بهبود پردازش پاسخ داشبورد؛ زمان‌های ثبت‌شدهٔ سرور، تغییر مشاهده‌شده را نشان می‌دهند.",
     evidenceNote: 'مقایسه‌ی دو درخواست پیش از تغییر با یک درخواست پس از تغییر در گزارش عملیاتی پروژه؛ این عدد زمان کامل بارگذاری مرورگر یا تضمین عملکرد در همه شرایط نیست.',
     skillsLabel: 'تخصص', skillsTitle: 'از رابط تا زیرساخت.',
     skillsIntro: 'ابزارها را در کنار مسئله‌ای می‌بینم که حل می‌کنند: رابط قابل استفاده، منطق مالی قابل اتکا و محصولی که بتوان آن را نگهداری کرد.',
@@ -88,10 +114,10 @@ module.exports = {
       'توسعه سرویس پایش قیمت، ماژول‌های مشترک احراز هویت و استقرار چند سرویس با Docker Compose.',
     ],
     resumeHamresid: [
-      'طراحی، توسعه و استقرار مستقل سامانه مالی در محیط عملیاتی (Production)، برای واریز، برداشت، تأیید رسید و اتصال به ته‌حساب با صف پایدار ثبت حسابداری.',
-      'کنترل درخواست‌های هم‌زمان با تراکنش و قفل‌گذاری PostgreSQL و آزمون سناریوهای تأیید رسید.',
-      'جداسازی استعلام بیرونی از پاسخ اولیه داشبورد؛ کاهش زمان پاسخ سرور از ۶٫۴۷–۸٫۵۴ ثانیه به ۱۴۱ میلی‌ثانیه در درخواست‌های مستند.',
-      'بهبود جست‌وجوی کاربران، بارگذاری مرحله‌ای تراکنش‌ها و پردازش تصویر رسید با Web Workers.',
+      "طراحی، توسعه و استقرار مستقل برنامهٔ تحت وب مالی تجاری و استفاده در عملیات واقعی کسب‌وکار.",
+      "توسعهٔ رابط‌های فارسی واکنش‌گرا و ابزارهای مدیریت با React، Next.js و TypeScript.",
+      "پیاده‌سازی اعتبارسنجی سرور و مدیریت دادهٔ رابطه‌ای با PostgreSQL و Drizzle ORM.",
+      "انجام آزمون رگرسیون، بررسی خطا و استقرار عملیاتی با Docker Compose."
     ],
   },
   en: {
@@ -121,18 +147,42 @@ module.exports = {
       visualTitle: 'One product. Three user experiences.', visualLabels: ['Customer', 'Administrator', 'Seller'], visualCenter: 'Trading core', visualBottom: 'Wallets · Products · Prices',
     },
     hamresid: {
-      name: 'Hamresid Financial', fullName: 'Hamresid financial operations platform',
-      tag: 'Financial operations / Accounting integration', period: 'Feb 2026 — Nov 2026',
-      summary: 'An operational financial system, independently designed, developed and deployed to production. Used for real deposit, withdrawal, receipt approval and accounting workflows, with a focus on data consistency and traceability.',
-      problem: 'Receipt approval and balance changes must remain consistent under concurrent requests. Accounting service interruptions also need traceable outcomes and a clear review process.',
-      solution: 'Implemented PostgreSQL transactions and locking for approvals, a persistent accounting job queue with inquiries before resubmission, and concurrency regression scenarios. External balance inquiries were separated from the initial dashboard response.',
-      outcomes: ['Tahesab integration with accounting status tracking', 'Concurrency control for approvals and balance changes', 'Receipt image processing with HEIC and PDF support', 'User search and progressive transaction loading'],
-      layers: ['Customer & administrator interfaces', 'Receipt workflow & accounting job queue', 'PostgreSQL & Tahesab integration'],
-      tech: ['Next.js', 'TypeScript', 'PostgreSQL', 'Drizzle ORM', 'Web Workers', 'Docker'],
-      visualTitle: 'From receipt to accounting record.', visualLabels: ['Receive', 'Review & approve', 'Record'], visualCenter: 'Traceable financial workflow', visualBottom: 'Validation · Transactions · Inquiries',
+      "name": "Hamresid Financial",
+      "fullName": "Hamresid financial operations platform",
+      "tag": "Commercial web application",
+      "period": "Feb 2026 — Nov 2026",
+      "summary": "A commercial financial web application, independently designed, developed and deployed to production for real business operations. Public material is limited to my role and technical experience.",
+      "problem": "Delivering a maintainable business application with a usable interface and dependable server-side behavior.",
+      "solution": "Owned the development lifecycle across interface design, TypeScript APIs, relational data modeling, testing and deployment. Product-specific workflows and implementation details remain private.",
+      "outcomes": [
+        "Responsive Persian and right-to-left interfaces",
+        "Server-side validation and access control",
+        "Relational data modeling and regression testing",
+        "Independent production deployment and maintenance"
+      ],
+      "layers": [
+        "Interface development",
+        "Server development",
+        "Data and delivery"
+      ],
+      "tech": [
+        "Next.js",
+        "TypeScript",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Docker"
+      ],
+      "visualTitle": "Independent full-stack development.",
+      "visualLabels": [
+        "Interface",
+        "Server",
+        "Data"
+      ],
+      "visualCenter": "Production web application",
+      "visualBottom": "Development · Testing · Deployment"
     },
     evidenceLabel: 'A documented improvement', evidenceTitle: 'A dashboard ready for work, sooner.', before: 'Before', after: 'After', beforeValue: '6.47–8.54 s', afterValue: '141 ms',
-    evidenceText: 'Separating an external balance inquiry from the initial dashboard load reduced server response time in the recorded request.',
+    evidenceText: "Improved dashboard response handling; recorded server timings illustrate the observed change.",
     evidenceNote: 'Two pre-change requests compared with one post-change request in the project operations report. These figures describe server response time, not full browser load time or a guarantee across workloads.',
     skillsLabel: 'Expertise', skillsTitle: 'From interface to infrastructure.',
     skillsIntro: 'I connect the tools to the problem: a usable interface, dependable financial logic and a product that can be maintained.',
@@ -160,10 +210,10 @@ module.exports = {
       'Built a price monitoring service, shared authentication modules and multi-service deployment with Docker Compose.',
     ],
     resumeHamresid: [
-      'Independently designed, developed and deployed an operational financial production system for deposit, withdrawal and receipt approvals, with Tahesab integration and a persistent accounting job queue.',
-      'Handled concurrent approval requests with PostgreSQL transactions and locking, supported by concurrency regression scenarios.',
-      'Separated external inquiries from initial dashboard loading; recorded server response time fell from 6.47–8.54 s to 141 ms in documented requests.',
-      'Improved user search, progressive transaction loading and receipt image processing with Web Workers.',
+      "Independently designed, developed and deployed a commercial financial web application used in real business operations.",
+      "Built responsive Persian interfaces and administrative tools with React, Next.js and TypeScript.",
+      "Implemented server-side validation and relational data handling with PostgreSQL and Drizzle ORM.",
+      "Handled regression testing, debugging and production deployment with Docker Compose."
     ],
   },
 };

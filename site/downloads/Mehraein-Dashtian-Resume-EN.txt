@@ -15,12 +15,12 @@ Docker Compose · Git · Turborepo · Node.js Test Runner · Playwright
 
 Selected production systems
 Hamresid Financial | Feb 2026 — Nov 2026
-https://www.kazemigold.ir/login
+https://github.com/Ravenumm/hamresid-overview
 Independently designed, developed & deployed
-- Independently designed, developed and deployed an operational financial production system for deposit, withdrawal and receipt approvals, with Tahesab integration and a persistent accounting job queue.
-- Handled concurrent approval requests with PostgreSQL transactions and locking, supported by concurrency regression scenarios.
-- Separated external inquiries from initial dashboard loading; recorded server response time fell from 6.47–8.54 s to 141 ms in documented requests.
-- Improved user search, progressive transaction loading and receipt image processing with Web Workers.
+- Independently designed, developed and deployed a commercial financial web application used in real business operations.
+- Built responsive Persian interfaces and administrative tools with React, Next.js and TypeScript.
+- Implemented server-side validation and relational data handling with PostgreSQL and Drizzle ORM.
+- Handled regression testing, debugging and production deployment with Docker Compose.
 
 Mehraein Gold | Aug 2025 — Oct 2026
 https://mehraeingold.ir/
