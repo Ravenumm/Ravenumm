@@ -1,0 +1,91 @@
+{
+  "source": "Devicon",
+  "repository": "https://github.com/devicons/devicon",
+  "commit": "32fe1d3b3f36ad11f90ab94f7db59738139c2bf6",
+  "license": "MIT",
+  "license_source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/LICENSE",
+  "trademark_notice_source": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/README.md#about-the-project",
+  "description": "Recognizable technology brand artwork distributed by Devicon. Not a claim of official endorsement by any technology owner.",
+  "assets": [
+    {
+      "file": "react.svg",
+      "technology": "React",
+      "source_path": "icons/react/react-original.svg",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg",
+      "source_sha256": "5825b649c8c04dec13ecf01d0182401bd0ec71789d2fa06224866d882cd1515f",
+      "derived_sha256": "b64571923394f31803b996ff25459915f11552cc207ab2d4f8149c3080666f46",
+      "viewBox": "0 0 128 128",
+      "changes": "Uniform 24 by 24 display dimensions; accessible title, role and label. Artwork and colors retained."
+    },
+    {
+      "file": "nextjs.svg",
+      "technology": "Next.js",
+      "source_path": "icons/nextjs/nextjs-original.svg",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nextjs/nextjs-original.svg",
+      "source_sha256": "d9435c4ede7133b376c0173a80226bb3856729366707cd96e9a66e39448d0288",
+      "derived_sha256": "243e9097e5184a08eb0524f28c97653cf92d3a5856116ccfa7441b55d3e0b580",
+      "viewBox": "0 0 128 128",
+      "changes": "Uniform 24 by 24 display dimensions; accessible title, role and label. Artwork and colors retained."
+    },
+    {
+      "file": "typescript.svg",
+      "technology": "TypeScript",
+      "source_path": "icons/typescript/typescript-original.svg",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/typescript/typescript-original.svg",
+      "source_sha256": "c9191199f4049920c2fc19035b8a6664f37f4689fcd9e8434e786097e78863f0",
+      "derived_sha256": "8cab9566098638841933d8f3d14cbcd586e8ac156e0f38357b456daf726490b2",
+      "viewBox": "0 0 128 128",
+      "changes": "Uniform 24 by 24 display dimensions; accessible title, role and label. Artwork and colors retained."
+    },
+    {
+      "file": "nodejs.svg",
+      "technology": "Node.js",
+      "source_path": "icons/nodejs/nodejs-original.svg",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nodejs/nodejs-original.svg",
+      "source_sha256": "3218687c5ea24a4d4c0a33dc5c287da38c33a72dcfe9382469d7ce4e0bf661fb",
+      "derived_sha256": "ce0dbf2756e2546a6006eeb82b488e89fd2e2de1f2c0578ae5c3ea0ef773c593",
+      "viewBox": "0 0 128 128",
+      "changes": "Uniform 24 by 24 display dimensions; accessible title, role and label. Artwork and colors retained."
+    },
+    {
+      "file": "postgresql.svg",
+      "technology": "PostgreSQL",
+      "source_path": "icons/postgresql/postgresql-original.svg",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/postgresql/postgresql-original.svg",
+      "source_sha256": "f220a436258ed014c512ba4f9c0de6b9e5c2c4b55331a0a29f8c7a1a12c36443",
+      "derived_sha256": "fa31d11598a2338b5d8f3af3aaa1329ae7b854fbc4263f03379464177dfac838",
+      "viewBox": "0 0 128 128",
+      "changes": "Uniform 24 by 24 display dimensions; accessible title, role and label. Artwork and colors retained."
+    },
+    {
+      "file": "docker.svg",
+      "technology": "Docker",
+      "source_path": "icons/docker/docker-original.svg",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/docker/docker-original.svg",
+      "source_sha256": "3fd830ea69431ed7a0b8d068cd5b34ad3f00a1a78195d50f13ff56713f2462e1",
+      "derived_sha256": "514f8dc8277a53f2dd5fa4aed7640f19ae594bb2d30ef407b42ad5f42de05b44",
+      "viewBox": "0 0 128 128",
+      "changes": "Uniform 24 by 24 display dimensions; accessible title, role and label. Artwork and colors retained."
+    },
+    {
+      "file": "git.svg",
+      "technology": "Git",
+      "source_path": "icons/git/git-original.svg",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg",
+      "source_sha256": "717a57ea97bf7e86de721dab3e68afac66332a10676d5c9abce4ae6a5a9c9983",
+      "derived_sha256": "6dd723404fa2e37401e5f9bcbfca7fa1dd5bbf1e309268346eb8103053560017",
+      "viewBox": "0 0 128 128",
+      "changes": "Uniform 24 by 24 display dimensions; accessible title, role and label. Artwork and colors retained."
+    },
+    {
+      "file": "playwright.svg",
+      "technology": "Playwright",
+      "source_path": "icons/playwright/playwright-original.svg",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/playwright/playwright-original.svg",
+      "source_sha256": "c829ee41780a2c9748b9aeeeec530dc9ceeade68687e252ff7f044c16a8c384b",
+      "derived_sha256": "041a59eb31519dbb32baecea3b37327c9a377c66a2af7e94402464e3e8e176d4",
+      "viewBox": "0 0 128 128",
+      "changes": "Uniform 24 by 24 display dimensions; accessible title, role and label. Artwork and colors retained."
+    }
+  ]
+}

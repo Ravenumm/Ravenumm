@@ -35,3 +35,9 @@ Keep claims tied to implementation or owner-provided background. Do not add comm
 The printable résumé excludes email and telephone details. Review it after any content update and regenerate the PDF before publication. The social preview is a local PNG; update it alongside the SVG branding when the professional identity changes.
 
 No license has been selected. Do not add a license until the owner chooses one.
+
+## Visual profile assets
+
+The README uses local SVGs with separate light, dark and narrow-screen variants. Keep the real Markdown capability, technology, architecture and measurement text when editing the graphics. Never replace it with image-only claims.
+
+Technology artwork and its MIT notice are retained in `assets/icons/`; this third-party notice does not select a license for the owner's project. Conceptual diagrams are not application screenshots. Measurement graphics must retain the individual observations and the explicit qualification in `docs/PROFILE_EVIDENCE.md`.

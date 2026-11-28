@@ -62,7 +62,7 @@ for p in files:
     if p.suffix in ('.md','.html'):
         check(not re.search(r'(?:mailto:|tel:|[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,})', content, re.I), relative + ': no private contact detail')
         github_links = re.findall(r'https://github\.com/[^\s<>"\)]+', content)
-        check(all(link == 'https://github.com/Ravenumm' for link in github_links), relative + ': GitHub links match approved public profile')
+        check(all(link in ('https://github.com/Ravenumm', 'https://github.com/Ravenumm/Ravenumm') or link.startswith('https://github.com/devicons/devicon') for link in github_links), relative + ': GitHub links match approved public profile')
         check(not re.search(r'[\u0600-\u06ff]', content), relative + ': public prose is English')
     if p.suffix == '.svg':
         try:
@@ -114,7 +114,7 @@ for p in ROOT.rglob('*.md'):
     check(content.count('```') % 2 == 0, p.name + ': closed Markdown code fences')
     for value in re.findall(r'\]\(([^)\s]+)\)', content): validate_link(p, value)
     for value in re.findall(r'(?:src|srcset)="([^"]+)"', content): validate_link(p, value)
-    if p.name == 'README.md':
+    if p == ROOT / 'README.md':
         check(not re.search(r'<(?:script|style|iframe|div|button)\b', content, re.I), 'README: GitHub-compatible presentation')
         check(all(x in content for x in ('<picture>','prefers-color-scheme: dark','## Technical expertise','## Selected work')), 'README: complete profile structure')
 
