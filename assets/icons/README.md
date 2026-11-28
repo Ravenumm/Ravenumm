@@ -13,3 +13,11 @@ The selected artwork is retained without path or color changes. Display dimensio
 `PROVENANCE.json` records the pinned source URL, original SHA-256 and derived SHA-256 for each icon. When embedding an icon beside a real text label, use empty image alternative text to avoid repetitive screen-reader output. When it stands alone, use the technology name as alternative text. Keep text labels available; never rely on icon color alone.
 
 `prepare-icons.py` is local preparation tooling and is not needed in the published icon directory.
+
+## Phase 3 additions
+
+The icon-specific Zod MIT notice is retained in [LICENSE.zod.txt](LICENSE.zod.txt), alongside the Simple Icons collection notice. These notices apply to the corresponding artwork, not to the owner's application repositories.
+
+JavaScript, Sass and Redux artwork comes from the same pinned Devicon source and MIT notice. Zod, Drizzle and Turborepo artwork is distributed by Simple Icons under CC0-1.0; see `LICENSE.simple-icons.txt` and `PROVENANCE.simple-icons.json` for pinned sources, original hashes and any icon-specific metadata. Brand and trademark rights remain with their owners.
+
+`tiles/` adds a consistent white frame around the source SVGs without changing their artwork geometry or brand colors. The icons are decorative when used beside their real text labels. REST, SQL and Docker Compose are named in text; an invented brand mark is not used for them. Node.js identifies its own test runner.

@@ -1,0 +1,37 @@
+{
+  "source": "Simple Icons",
+  "commit": "585b247ff866e6d359124bcf3d63c4346dfaed03",
+  "license": "CC0-1.0",
+  "license_source": "https://github.com/simple-icons/simple-icons/blob/585b247ff866e6d359124bcf3d63c4346dfaed03/LICENSE.md",
+  "assets": [
+    {
+      "file": "zod.svg",
+      "source_url": "https://github.com/simple-icons/simple-icons/blob/585b247ff866e6d359124bcf3d63c4346dfaed03/icons/zod.svg",
+      "brand_source": "https://github.com/colinhacks/zod/blob/ff89187172ac6aa4a6264592980d1628ee785242/logo/Logo%20White.ai",
+      "collection_license": "CC0-1.0",
+      "icon_license": {
+        "type": "MIT"
+      },
+      "original_sha256": "e8808a8b34a76aa064ca1b5b378d4f73cbc7690303f1e4a1c864d2ad08b712b3",
+      "derived_sha256": "4f240b6e87369fc4171bcfeb5a89f0b0d36b42214e850e6cffdfb56bbfd6b45c"
+    },
+    {
+      "file": "drizzle.svg",
+      "source_url": "https://github.com/simple-icons/simple-icons/blob/585b247ff866e6d359124bcf3d63c4346dfaed03/icons/drizzle.svg",
+      "brand_source": "https://orm.drizzle.team",
+      "collection_license": "CC0-1.0",
+      "icon_license": null,
+      "original_sha256": "dbe13ddf4a2c69ee6379e29edcd82584c13499b59304d94b2d29631527b9a46d",
+      "derived_sha256": "deae5ac5cf5ee6607d5b4f04988d92d230f521371e432578940bb3668444de37"
+    },
+    {
+      "file": "turborepo.svg",
+      "source_url": "https://github.com/simple-icons/simple-icons/blob/585b247ff866e6d359124bcf3d63c4346dfaed03/icons/turborepo.svg",
+      "brand_source": "https://vercel.com/geist/brands",
+      "collection_license": "CC0-1.0",
+      "icon_license": null,
+      "original_sha256": "ac2ca04b129601cb94809ef788778dd4ae1ade4123d7dcfb0810dc4a4d068519",
+      "derived_sha256": "023527d079d02e93f17644b4205d35dabeff10f13a491467fd2188a1e4f64ab0"
+    }
+  ]
+}

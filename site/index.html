@@ -19,6 +19,7 @@
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/theme.js" defer></script>
+  <script src="assets/case-links.js" defer></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -52,7 +53,7 @@
         <article class="project">
           <div class="project-art" aria-hidden="true"><span class="art-node">Customer</span><span class="art-line"></span><span class="art-node">Trading</span><span class="art-line"></span><span class="art-node">Operations</span></div>
           <div class="project-body"><p class="eyebrow">Gold trading / Web platform</p><h3>Gold Trading Platform</h3><p>Customer, administrator and seller applications that connect gold trading, wallets and product management.</p><p class="tech">Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · Docker</p>
-            <details class="case-study"><summary>Read the case study</summary>
+            <details class="case-study" id="case-mehraein-gold"><summary>Read the case study</summary>
               <h4>The problem</h4><p>Gold buying and selling brings together prices, orders, wallet balances and different operational roles. The application needs to make these workflows understandable across its interfaces.</p>
               <h4>The implementation</h4><p>A monorepo contains three role-specific web applications, shared authentication and database modules, and a separate price-monitoring service.</p>
               <h4>My contribution</h4><p>Independent design and full-stack development, from the interfaces and business workflows to data models and deployment configuration.</p>
@@ -64,7 +65,7 @@
         <article class="project">
           <div class="project-art" aria-hidden="true"><span class="art-node">Receipt</span><span class="art-line"></span><span class="art-node">Approval</span><span class="art-line"></span><span class="art-node">Accounting</span></div>
           <div class="project-body"><p class="eyebrow">Financial operations / Integration</p><h3>Financial Operations System</h3><p>Deposit and withdrawal workflows, receipt approval and accounting integration, with an emphasis on consistent financial state.</p><p class="tech">Next.js · TypeScript · PostgreSQL · Drizzle ORM · Web Workers · Docker</p>
-            <details class="case-study"><summary>Read the case study</summary>
+            <details class="case-study" id="case-hamresid-financial"><summary>Read the case study</summary>
               <h4>The problem</h4><p>Concurrent receipt approvals and interruptions to an external accounting service can make financial operations difficult to track and reconcile.</p>
               <h4>The implementation</h4><p>PostgreSQL transactions and locking support the approval workflow. Persistent accounting jobs track delivery to the accounting service, while receipt processing and progressive data loading support the interface.</p>
               <h4>My contribution</h4><p>Independent design and full-stack development of the financial workflows, administrative interface and service integration.</p>

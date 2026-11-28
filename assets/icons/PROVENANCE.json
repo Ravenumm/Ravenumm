@@ -86,6 +86,27 @@
       "derived_sha256": "041a59eb31519dbb32baecea3b37327c9a377c66a2af7e94402464e3e8e176d4",
       "viewBox": "0 0 128 128",
       "changes": "Uniform 24 by 24 display dimensions; accessible title, role and label. Artwork and colors retained."
+    },
+    {
+      "file": "javascript.svg",
+      "technology": "javascript",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/javascript/javascript-original.svg",
+      "original_sha256": "0656ff65fc8eeacda5c78d7f9ffe91ec1eb919db64f56e0b7dcd460af4bbd36c",
+      "derived_sha256": "1b62bb2c9aa2a1b511924b88ca05ca8013ba6793170fe3d9001f7cc5da0c9d35"
+    },
+    {
+      "file": "sass.svg",
+      "technology": "sass",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/sass/sass-original.svg",
+      "original_sha256": "c5cfd1072695faba7d5c23ee4c4e373dad16463cb55980e8118002d445bd764e",
+      "derived_sha256": "6849534bc08eab47f19456508a3d22c7558fbeb0bcb492e8d30025f642f1ce86"
+    },
+    {
+      "file": "redux.svg",
+      "technology": "redux",
+      "source_url": "https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/redux/redux-original.svg",
+      "original_sha256": "72a56f5d8acc368b77624e1e7b7d8a2acbbc070ac6bf5d1b9979c92072d89962",
+      "derived_sha256": "044b22b71a716055378fb6305a8f7327f686c3392382506f70b00a0b3fe14705"
     }
   ]
 }
