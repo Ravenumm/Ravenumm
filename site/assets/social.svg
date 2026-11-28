@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+    <title id="title">Mehraein Dashtian — Full-stack Web Developer</title>
+    <desc id="desc">Financial workflows and gold trading systems. Ravenumm on GitHub.</desc>
+    <rect width="1200" height="340" rx="20" fill="#ffffff"/>
+    <g transform="translate(40 44) scale(2.8)" fill="none" stroke="#3b1766" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"><path d="M8 28V12l12 12 12-12v16M14 28V20m12 8V20"/></g>
+    <path d="M150 58v70M60 286h1080" stroke="#e8e3ed"/>
+    <g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+    <text x="180" y="87" font-size="21" letter-spacing="3" fill="#665e70">RAVENUMM / FULL-STACK WEB</text>
+    <text x="60" y="193" font-size="57" font-weight="600" fill="#21192c">Mehraein Dashtian</text>
+    <text x="63" y="240" font-size="26" fill="#665e70">Financial workflows. Gold trading systems.</text>
+    <text x="60" y="318" font-size="16" fill="#665e70">INTERFACE / APPLICATION / DATA / DELIVERY</text>
+    </g></svg>

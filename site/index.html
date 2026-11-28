@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mehraein Dashtian — Full-stack Web Developer</title>
+  <meta name="description" content="Mehraein Dashtian builds full-stack web applications for financial workflows and gold trading with React, Next.js, TypeScript and PostgreSQL.">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Mehraein Dashtian — Full-stack Web Developer">
+  <meta property="og:description" content="Financial workflows, gold trading systems and thoughtful full-stack engineering.">
+  <meta property="og:url" content="https://ravenumm.github.io/Ravenumm/">
+  <meta property="og:image" content="https://ravenumm.github.io/Ravenumm/assets/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Mehraein Dashtian — financial workflows and gold trading systems">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ravenumm.github.io/Ravenumm/">
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/theme.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#main"><span class="brand-symbol" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none"><path d="M8 28V12l12 12 12-12v16M14 28V20m12 8V20" stroke="currentColor" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter"/></svg></span><span>Mehraein Dashtian</span></a>
+      <div class="navlinks"><a href="#work">Selected work</a><a href="#expertise">Expertise</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div id="theme-control" hidden><label for="theme">Theme</label><select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select></div>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="intro-title">
+      <div>
+        <p class="eyebrow">Mehraein Dashtian / Full-stack Web Developer</p>
+        <h1 id="intro-title">From market insight<span>to working software.</span></h1>
+        <p class="intro">I build web applications for financial operations and gold trading, connecting clear interfaces with business workflows and relational data.</p>
+        <div class="actions"><a class="button" href="#work">Explore selected work</a><a class="button secondary" href="resume.html">View résumé</a></div>
+      </div>
+      <figure class="system">
+        <figcaption>Across the application</figcaption>
+        <div class="layer"><strong>Interface</strong><span>React · Next.js · TypeScript</span></div>
+        <div class="layer"><strong>Business workflows</strong><span>APIs · Approvals · Integrations</span></div>
+        <div class="layer"><strong>Data & transactions</strong><span>PostgreSQL · Drizzle ORM</span></div>
+        <div class="layer"><strong>Delivery</strong><span>Docker Compose · Git</span></div>
+        <p class="system-note">A practical focus on the whole product.</p>
+      </figure>
+    </section>
+    <section id="work" class="section wrap" aria-labelledby="work-title">
+      <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="work-title">Built around real workflows.</h2></div><p>Two systems presented in my portfolio, with a focus on the problem, implementation and engineering decisions.</p></div>
+      <div class="work-grid">
+        <article class="project">
+          <div class="project-art" aria-hidden="true"><span class="art-node">Customer</span><span class="art-line"></span><span class="art-node">Trading</span><span class="art-line"></span><span class="art-node">Operations</span></div>
+          <div class="project-body"><p class="eyebrow">Gold trading / Web platform</p><h3>Gold Trading Platform</h3><p>Customer, administrator and seller applications that connect gold trading, wallets and product management.</p><p class="tech">Next.js · React · TypeScript · PostgreSQL · Drizzle ORM · Docker</p>
+            <details class="case-study"><summary>Read the case study</summary>
+              <h4>The problem</h4><p>Gold buying and selling brings together prices, orders, wallet balances and different operational roles. The application needs to make these workflows understandable across its interfaces.</p>
+              <h4>The implementation</h4><p>A monorepo contains three role-specific web applications, shared authentication and database modules, and a separate price-monitoring service.</p>
+              <h4>My contribution</h4><p>Independent design and full-stack development, from the interfaces and business workflows to data models and deployment configuration.</p>
+              <figure class="project-diagram"><div>Customer · Administrator · Seller</div><div>Shared authentication · Trading workflows · Price monitoring</div><div>PostgreSQL · Shared database module</div><figcaption>Architecture schematic, based on the portfolio description.</figcaption></figure>
+              <h4>Scope and limitations</h4><p>Private source code. No public demo, production availability claim or commercial metrics are presented here.</p>
+            </details>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-art" aria-hidden="true"><span class="art-node">Receipt</span><span class="art-line"></span><span class="art-node">Approval</span><span class="art-line"></span><span class="art-node">Accounting</span></div>
+          <div class="project-body"><p class="eyebrow">Financial operations / Integration</p><h3>Financial Operations System</h3><p>Deposit and withdrawal workflows, receipt approval and accounting integration, with an emphasis on consistent financial state.</p><p class="tech">Next.js · TypeScript · PostgreSQL · Drizzle ORM · Web Workers · Docker</p>
+            <details class="case-study"><summary>Read the case study</summary>
+              <h4>The problem</h4><p>Concurrent receipt approvals and interruptions to an external accounting service can make financial operations difficult to track and reconcile.</p>
+              <h4>The implementation</h4><p>PostgreSQL transactions and locking support the approval workflow. Persistent accounting jobs track delivery to the accounting service, while receipt processing and progressive data loading support the interface.</p>
+              <h4>My contribution</h4><p>Independent design and full-stack development of the financial workflows, administrative interface and service integration.</p>
+              <figure class="project-diagram"><div>Customer interface · Administrative interface</div><div>Receipt validation · Transactional approval</div><div>PostgreSQL · Accounting job queue · External accounting service</div><figcaption>Architecture schematic, based on the portfolio description.</figcaption></figure>
+              <h4>Scope and limitations</h4><p>Private source code. The portfolio describes implemented capabilities; no load-test result, service guarantee or production data is published.</p>
+            </details>
+          </div>
+        </article>
+      </div>
+      <p class="disclosure">Source repositories are private. These summaries are drawn from my existing portfolio. Source code and a live demonstration are not currently available publicly.</p>
+    </section>
+    <section id="expertise" class="section wrap" aria-labelledby="expertise-title">
+      <div class="section-heading"><div><p class="eyebrow">Technical expertise</p><h2 id="expertise-title">From interface to delivery.</h2></div><p>A focused stack for application interfaces, relational data and financial business workflows.</p></div>
+      <div class="expertise">
+        <article><h3>Interfaces</h3><p>Administrative dashboards, Persian and right-to-left experiences, and interactive workflows.</p><ul><li>React & Next.js</li><li>TypeScript & JavaScript</li><li>SCSS & Redux Toolkit</li></ul></article>
+        <article><h3>Backend & data</h3><p>APIs, authentication, transactions and accounting service integrations.</p><ul><li>Node.js & REST APIs</li><li>PostgreSQL & SQL</li><li>Drizzle ORM & Zod</li></ul></article>
+        <article><h3>Quality & delivery</h3><p>Shared application modules, workflow regression tests and service deployment.</p><ul><li>Docker Compose & Git</li><li>Turborepo</li><li>Node.js Test Runner & Playwright</li></ul></article>
+      </div>
+    </section>
+    <section id="about" class="section wrap about" aria-labelledby="about-title">
+      <div><p class="eyebrow">About me</p><h2 id="about-title">Domain knowledge,<br>translated into software.</h2></div>
+      <div><p>My experience in goldsmithing and gold retail gives me a practical understanding of products, trading and day-to-day business needs. I bring that context into software development so the application stays connected to the actual problem.</p><p>I am a computer engineering undergraduate. My current technical focus is reliable financial workflows, clear administrative interfaces and maintainable full-stack applications.</p><dl><dt>Specialization</dt><dd>Financial operations & gold trading systems</dd><dt>Education</dt><dd>B.Sc. in Computer Engineering — in progress</dd><dt>Approach</dt><dd>Product context, implementation and maintainability</dd></dl></div>
+    </section>
+  </main>
+  <section id="contact" class="contact" aria-labelledby="contact-title"><div class="wrap contact-inner"><div><p class="eyebrow">Connect</p><h2 id="contact-title">Start a professional conversation.</h2><p>Find my developer profile on GitHub or connect with me on LinkedIn.</p></div><div class="contact-links"><a class="button" href="https://github.com/Ravenumm">GitHub profile</a><a class="button secondary" href="https://www.linkedin.com/in/mehraein-dashtian">LinkedIn</a></div></div></section>
+  <footer class="footer wrap"><span>Mehraein Dashtian · Full-stack Web Developer</span><a href="#main">Back to top</a></footer>
+</body>
+</html>
