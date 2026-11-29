@@ -5,7 +5,7 @@
   <img src="assets/branding/header-light.svg" alt="Mehraein Dashtian — Full-Stack Software Developer. Financial workflows, from interface to reliable data." width="1080">
 </picture>
 
-[Portfolio](https://ravenumm.github.io/Ravenumm/) · [Résumé](https://ravenumm.github.io/Ravenumm/downloads/Mehraein-Dashtian-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mehraein-dashtian) · [Case studies](https://ravenumm.github.io/Ravenumm/#work)
+[Portfolio](https://mehraeindashtian.ir/) · [Résumé](https://mehraeindashtian.ir/downloads/Mehraein-Dashtian-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/mehraein-dashtian) · [Case studies](https://mehraeindashtian.ir/#work)
 
 # Engineering, with domain context.
 
@@ -52,7 +52,7 @@ A commercial gold and jewelry trading platform, independently designed, develope
 
 **Approach:** shared authentication and data modules keep the role-specific applications aligned. A dedicated service handles price monitoring, while Docker Compose defines the multi-service deployment.
 
-[Read the Mehraein Gold case study](https://ravenumm.github.io/Ravenumm/#case-mehraein-gold)
+[Read the Mehraein Gold case study](https://mehraeindashtian.ir/#case-mehraein-gold)
 
 ### Hamresid Financial
 

@@ -3,7 +3,7 @@
 mehraeindashtian@gmail.com | 09175459988 | ایران
 https://github.com/Ravenumm
 https://www.linkedin.com/in/mehraein-dashtian
-https://ravenumm.github.io/Ravenumm/
+https://mehraeindashtian.ir/
 
 خلاصه حرفه‌ای
 توسعه‌دهنده نرم‌افزار فول‌استک و دانشجوی مهندسی کامپیوتر با تجربه طراحی، توسعه و استقرار مستقل سامانه‌های مالی و معاملات طلا در محیط عملیاتی (Production). دارای تجربه عملی در معماری برنامه‌های تحت وب، طراحی پایگاه داده، مدیریت تراکنش‌ها، کنترل هم‌زمانی، یکپارچه‌سازی سرویس‌های حسابداری و بهینه‌سازی عملکرد نرم‌افزار با استفاده از React، Next.js، TypeScript و PostgreSQL. برخوردار از شناخت عملی فرایندهای کسب‌وکار و نیازهای صنعت طلا.

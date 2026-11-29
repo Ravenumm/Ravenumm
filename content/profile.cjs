@@ -5,10 +5,10 @@ module.exports = {
   phone: '09175459988',
   phoneInternational: '+989175459988',
   phoneDisplayInternational: '+98 917 545 9988',
-  // Verified against GitHub Pages settings and an HTTP 200 identity check.
-  // Replace this one value after a future custom domain is connected and verified.
-  portfolioUrl: 'https://ravenumm.github.io/Ravenumm/',
-  portfolioUrlVerifiedOn: '2026-11-28',
+  // Owner verified public HTTPS /health and certificate-checked portfolio routes.
+  // See review/domain-connection.json for the owner-run deployment evidence.
+  portfolioUrl: 'https://mehraeindashtian.ir/',
+  portfolioUrlVerifiedOn: '2026-11-29',
   projectShowcases: { gold: 'https://mehraeingold.ir/', hamresid: 'https://github.com/Ravenumm/hamresid-overview' },
   commercialSourcesPrivate: true,
   // Add full public profile URLs when available. Empty values are not displayed.
